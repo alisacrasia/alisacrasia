@@ -1,5 +1,5 @@
 				   
-								   ╭    ︵  ' m᥆rᥱ іᥒ𝖿᥆ ᥆ᥒ 𝒔𝒕𝒓𝒂𝒘𝒑𝒂𝒈𝒆(𝒔)!    𓏵𓏵  ㅤ
+					  ╭    ︵  ' SORRY, w̆̈ᥱ’rᥱ ᥲძძіᥴ𝗍ᥱძ 𝗍᥆ mᥲkіᥒg 𝒔𝒕𝒓𝒂𝒘𝒑𝒂𝒈𝒆(𝒔), 𝗀𝗈 𝗉𝖾𝖾𝗄!   𓏵𓏵  ㅤ
  
           ໒   ָ֢ "what a privilege to find someone who, at this point in life, gives you first times again." ⟢
 		                                  
