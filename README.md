@@ -5,18 +5,21 @@
 		                                  
 							    ಣ  ˚   𝗌͟𝗍͟𝖺͟𝗍͟𝗎͟𝗌͟: o̶n̶l̶i̶n̶e̶  ｡   ໒   𝗔𝗹𝗶  + 𝒽𝑒/m͜͡ouse ͜     ꒱ྀ 
 
-<img width="1812" height="168" alt="image" src="https://github.com/user-attachments/assets/3b600a57-916e-4b0e-80a4-bd5e03395533" />
+<img width="1194" height="77" alt="tumblr_12d0ba98ed9530e278ac56c012389e45_06a07397_1280" src="https://github.com/user-attachments/assets/a0cedb70-beed-47ec-bae1-0c6ddba5f043" />
 
 
 
 
-<img width="2048" height="691" alt="image" src="https://github.com/user-attachments/assets/aa52ef83-3b51-4b92-abd5-daffe8ac97a3" />
 
-<img width="2048" height="123" alt="tumblr_e05379895d7621f800c09d9d1a06676c_cd5e63cf_2048" src="https://github.com/user-attachments/assets/99e14ce7-008f-4df6-bb1d-e088b7cad9ed" />
-
+<img width="1024" height="347" alt="Huginbanner" src="https://github.com/user-attachments/assets/665fd58a-0435-48b9-bb69-7d9442fc8cb9" />
 
 
-													︶ ‿̩͙𝄞　"you poor sweet innocent thing, dry your eyes  ་།  　་༘࿐
+<img width="2048" height="293" alt="tumblr_3aca4a6fb14952abd2f050e96b551830_436a6a33_2048" src="https://github.com/user-attachments/assets/0033bc9e-51da-470a-bab1-2cc5869ab379" />
+
+
+
+
+													︶ ‿̩͙𝄞　"what can i do? what can i say?  ་།  　་༘࿐
 																		
-											  ꒷ 	゛ 𝖺𝗇𝖽 testify——you know you live to break me!"   𓏲ּ𝄢　₊   
+											  ꒷ 	゛ choose your weapon, time to pay!"   𓏲ּ𝄢　₊   
 
