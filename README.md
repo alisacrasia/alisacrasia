@@ -12,9 +12,9 @@
 
 <img width="1024" height="347" alt="Huginbanner" src="https://github.com/user-attachments/assets/665fd58a-0435-48b9-bb69-7d9442fc8cb9" />
 
-												             ︶ ‿̩͙𝄞　"oh yeah, i want to kiss you on the mouth  ་།  　་༘࿐
+												        ︶ ‿̩͙𝄞　"oh yeah, i want to kiss you on the mouth  ་།  　་༘࿐
 																		
-											          ꒷ 	゛ take my tongue and lead it southbound,"   𓏲ּ𝄢　₊   
+											   ꒷ 	゛ take my tongue and lead it southbound,"   𓏲ּ𝄢　₊   
 
 <img width="2048" height="218" alt="tumblr_e5dadec040c31084a0b22a1a4c296061_e1f1083b_2048" src="https://github.com/user-attachments/assets/acb848ac-1513-4a81-86f7-927a8bca57da" />
 
