@@ -10,11 +10,7 @@
 		                                  
 							            ಣ  ˚   𝗌͟𝗍͟𝖺͟𝗍͟𝗎͟𝗌͟: o̶n̶l̶i̶n̶e̶  ｡   ໒   𝗔𝗹𝗶  + 𝒽𝑒/m͜͡ouse ͜     ꒱ྀ 
 
-<img width="2048" height="218" alt="tumblr_e5dadec040c31084a0b22a1a4c296061_e1f1083b_2048" src="https://github.com/user-attachments/assets/8883e4a2-397f-462a-9093-ef656d3772a4" />
-
-
-
-
+<img width="2048" height="218" alt="tumblr_e5dadec040c31084a0b22a1a4c296061_e1f1083b_2048" src="https://github.com/user-attachments/assets/acb848ac-1513-4a81-86f7-927a8bca57da" />
 
 
 
