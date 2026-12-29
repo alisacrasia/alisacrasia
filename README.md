@@ -4,11 +4,11 @@
 
 
 				   
-					  ╭    ︵  ' Sorry, wᥱ’rᥱ ᥲძძіᥴ𝗍ᥱძ 𝗍᥆ mᥲkіᥒg 𝒔𝒕𝒓𝒂𝒘𝒑𝒂𝒈𝒆(𝒔), 𝗀𝗈 𝗉𝖾𝖾𝗄!   𓏵𓏵  ㅤ
- 
-          ໒   ָ֢ "what a privilege to find someone who, at this point in life, gives you first times again." ⟢
+					          ╭    ︵  ' Sorry, wᥱ’rᥱ ᥲძძіᥴ𝗍ᥱძ 𝗍᥆ mᥲkіᥒg 𝒔𝒕𝒓𝒂𝒘𝒑𝒂𝒈𝒆(𝒔), 𝗀𝗈 𝗉𝖾𝖾𝗄!   𓏵𓏵  ㅤ
+
+                  ໒   ָ֢ "what a privilege to find someone who, at this point in life, gives you first times again." ⟢
 		                                  
-							    ಣ  ˚   𝗌͟𝗍͟𝖺͟𝗍͟𝗎͟𝗌͟: o̶n̶l̶i̶n̶e̶  ｡   ໒   𝗔𝗹𝗶  + 𝒽𝑒/m͜͡ouse ͜     ꒱ྀ 
+							            ಣ  ˚   𝗌͟𝗍͟𝖺͟𝗍͟𝗎͟𝗌͟: o̶n̶l̶i̶n̶e̶  ｡   ໒   𝗔𝗹𝗶  + 𝒽𝑒/m͜͡ouse ͜     ꒱ྀ 
 
 <img width="2048" height="218" alt="tumblr_e5dadec040c31084a0b22a1a4c296061_e1f1083b_2048" src="https://github.com/user-attachments/assets/8883e4a2-397f-462a-9093-ef656d3772a4" />
 
@@ -21,14 +21,9 @@
 
 <img width="1024" height="347" alt="Huginbanner" src="https://github.com/user-attachments/assets/665fd58a-0435-48b9-bb69-7d9442fc8cb9" />
 
-<img width="2048" height="293" alt="prettywitchbanner" src="https://github.com/user-attachments/assets/543fba42-b885-4c89-84e4-5821a1b4b852" />
-
-
-
-
-
-
-													︶ ‿̩͙𝄞　"what can i do? what can i say?  ་།  　་༘࿐
+												             ︶ ‿̩͙𝄞　"what can i do? what can i say?  ་།  　་༘࿐
 																		
-											  ꒷ 	゛ choose your weapon, time to pay!"   𓏲ּ𝄢　₊   
+											          ꒷ 	゛ choose your weapon, time to pay!"   𓏲ּ𝄢　₊   
+
+<img width="2048" height="293" alt="prettywitchbanner" src="https://github.com/user-attachments/assets/543fba42-b885-4c89-84e4-5821a1b4b852" />
 
