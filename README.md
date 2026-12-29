@@ -1,5 +1,6 @@
 
-<img width="1194" height="77" alt="tumblr_12d0ba98ed9530e278ac56c012389e45_06a07397_1280" src="https://github.com/user-attachments/assets/5c81c754-4259-46d5-9b75-0ca616590aa9" />
+<img width="1194" height="77" alt="rocketbanner" src="https://github.com/user-attachments/assets/1fc408d4-539a-401d-88ae-67c39fc9d941" />
+
 
 				   
 					  ╭    ︵  ' Sorry, wᥱ’rᥱ ᥲძძіᥴ𝗍ᥱძ 𝗍᥆ mᥲkіᥒg 𝒔𝒕𝒓𝒂𝒘𝒑𝒂𝒈𝒆(𝒔), 𝗀𝗈 𝗉𝖾𝖾𝗄!   𓏵𓏵  ㅤ
