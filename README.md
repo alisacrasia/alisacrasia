@@ -19,7 +19,8 @@
 
 <img width="1024" height="347" alt="Huginbanner" src="https://github.com/user-attachments/assets/665fd58a-0435-48b9-bb69-7d9442fc8cb9" />
 
-<img width="2048" height="293" alt="tumblr_3aca4a6fb14952abd2f050e96b551830_436a6a33_2048" src="https://github.com/user-attachments/assets/0033bc9e-51da-470a-bab1-2cc5869ab379" />
+<img width="2048" height="293" alt="tumblr_de5e926d98e1c4d0e1eddaab8718d8b0_ace09eec_2048" src="https://github.com/user-attachments/assets/a53d51d1-1b9f-4c06-9d45-4fc27f544120" />
+
 
 
 
