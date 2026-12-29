@@ -1,6 +1,7 @@
 
 
-<img width="1194" height="77" alt="rocketbanner" src="https://github.com/user-attachments/assets/613b241e-96a3-4948-96b6-b2dd633c5879" />
+<img width="1194" height="77" alt="rocketbanner" src="https://github.com/user-attachments/assets/7587c3da-d0ab-4f28-b1f6-e0a4e63b1b17" />
+
 
 				   
 					          ╭    ︵  ' Sorry, wᥱ’rᥱ ᥲძძіᥴ𝗍ᥱძ 𝗍᥆ mᥲkіᥒg 𝒔𝒕𝒓𝒂𝒘𝒑𝒂𝒈𝒆(𝒔), 𝗀𝗈 𝗉𝖾𝖾𝗄!   𓏵𓏵  ㅤ
